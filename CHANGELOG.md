@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/compliance-framework/plugin-file-attestation-sarif-policies/compare/v0.2.2...v0.2.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-file-attestation-sarif-policies/issues/15)) ([8cb222a](https://github.com/compliance-framework/plugin-file-attestation-sarif-policies/commit/8cb222ab5612ccc1eba7f4fe8ba53c02df468a46))
+
 ## [0.2.2](https://github.com/compliance-framework/plugin-file-attestation-sarif-policies/compare/v0.2.1...v0.2.2) (2026-12-02)
 
 
